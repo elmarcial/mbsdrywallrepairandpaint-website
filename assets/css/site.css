@@ -736,11 +736,11 @@ button.tile:hover img { transform: scale(1.03); }
 /* Wider screens */
 @media (min-width: 640px) {
   .card-grid { grid-template-columns: 1fr 1fr; }
-  .trust-grid { grid-template-columns: 1fr 1fr; }
   .photo-grid { grid-template-columns: repeat(3, 1fr); }
 }
 
 @media (min-width: 800px) {
+  .trust-grid { grid-template-columns: repeat(3, 1fr); }
   .form-grid { grid-template-columns: 1fr 1fr; }
   .field-wide { grid-column: 1 / -1; }
   .service-block {
